@@ -1,4 +1,4 @@
-local WORKER_URL: string = "https://hub.zerosnow.workers.dev/"
+local WORKER_URL: string = "https://key.zerosnow.workers.dev/"
 
 local function fetchPayload(url: string): string?
     local ok, response = pcall(function()
